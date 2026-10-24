@@ -1,6 +1,7 @@
 ## Why am I getting a "Windows Protected Your PC" notification?
 
 - Because Windows doesn't like unsigned `.bat` files. Click "More info" and then "Run anyway".
+- Open Source Arras does not perform any malicious behavior by itself. If you're still not sure, the source code is public for you to check for yourself.
 
 ## How do I access the Shiny menu or dev tanks?
 
