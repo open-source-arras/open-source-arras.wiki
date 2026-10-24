@@ -67,3 +67,4 @@ POSITION: [length, width, aspect, x, y, angle, delay, layer]
 - The layer the gun renders on, irrespective of the order of the gun in the `Class`'s `GUNS`.
 - Not to be confused with the global `LAYER` that turrets use.
 - This does _not_ render the gun above the body. Use `DRAW_ABOVE: true` in a gun's `PROPERTIES` for that.
+- This is intended for advanced users who are trying to create animated guns, like the Gatling Gun branch in havre.io. For casual users, we recommend simply ordering your `GUNS` properly.
