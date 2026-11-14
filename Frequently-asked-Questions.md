@@ -10,7 +10,7 @@
 
 ## Why is my code from my old `arras-template`-based server not working?
 
-- A lot of changes have been made to things like `Class`/`guntype` names in order to make them immediately understandable to novices, among other changes to improve code quality. **You _will_ need to change your code to accommodate these changes!**
+- A lot of changes have been made to things such as `Class`/`guntype` names and syntax in order to improve code quality and readability. **You _will_ need to change your code to accommodate these changes!**
 
 ## My code editor has red underlines and my game crashes but my code looks fine!
 
